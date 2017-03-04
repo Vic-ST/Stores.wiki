@@ -1,4 +1,4 @@
-<ul style="display:inline">
+<ul style="display:inline;">
 <li><a href="https://github.com/StevenCopeland/Stores/wiki/About">About>About</a></li>
 <li><a href="https://github.com/StevenCopeland/Stores/wiki/Home">About>Home</a></li>
 </ul>
