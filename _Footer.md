@@ -1,0 +1,1 @@
+All code is made by @StevenCopeland and @Goredbirds &copy; Copeland 2017
