@@ -1,0 +1,1 @@
+This game was made in the month December of 2017. It was made by @Goredbirds and a few of his friends. 
