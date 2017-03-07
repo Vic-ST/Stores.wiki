@@ -3,4 +3,3 @@
 <li><a href="https://github.com/StevenCopeland/Stores/wiki/Home">Home</a></li>
 <li><a href="https://github.com/StevenCopeland/Stores/wiki/History">History</a></li>
 </ul>
-<hr/>
