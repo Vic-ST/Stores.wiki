@@ -1,1 +1,1 @@
-This game was made in the month December of 2017. It was made by @Goredbirds and a few of his friends. 
+This game was made in the month December of 2017. It was made by @Goredbirds and a few of his friends. Me and @Goredbirds had already made a little of the game Factories so took on the challenge. We used <a href="https://www.codecademy.com/">Codecademy</a> to make it at first, but we quickly found out that <a href="https://www.codecademy.com/">Codecademy</a> really isn't made to share code, so we moved it here. 
