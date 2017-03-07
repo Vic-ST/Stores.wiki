@@ -1,1 +1,1 @@
-This is a game made by the hard work of @StevenCopeland(me) and @Goredbirds(not me). 
+This is a game made by the hard work of @StevenCopeland(me) and @Goredbirds.
