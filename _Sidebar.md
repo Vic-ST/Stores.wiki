@@ -1,6 +1,6 @@
 <ul style="display:inline;">
-<li><a href="https://github.com/StevenCopeland/Stores/wiki/About">About>About</a></li>
-<li><a href="https://github.com/StevenCopeland/Stores/wiki/Home">Home>Home</a></li>
-<li><a href="https://github.com/StevenCopeland/Stores/wiki/History">History>History</a></li>
+<li><a href="https://github.com/StevenCopeland/Stores/wiki/About">About</a></li>
+<li><a href="https://github.com/StevenCopeland/Stores/wiki/Home">Home</a></li>
+<li><a href="https://github.com/StevenCopeland/Stores/wiki/History">History</a></li>
 </ul>
 <hr/>
